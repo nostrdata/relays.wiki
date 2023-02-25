@@ -1,4 +1,4 @@
 ## relays
 
-https://relays.xport.top/
-https://nostr.watch/relays.json
+- https://relays.xport.top/
+- https://nostr.watch/relays.json
